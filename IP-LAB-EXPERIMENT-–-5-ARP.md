@@ -20,7 +20,8 @@ address of gaia.cs.umass.edu? What device has this as its Ethernet address?
 
 c. Give the hexadecimal value for the two-byte Frame type field. What upper layer
 protocol does this correspond to?
-he hex value for the Frame type ﬁeld is 0x0800. This corresponds to the IP protocol (the frame type ﬁled indicates that the nest layer above IP – the layer to which the payload of this Ethernet frame will be passed – is IP.
+
+The hex value for the Frame type ﬁeld is 0x0800. This corresponds to the IP protocol (the frame type ﬁled indicates that the nest layer above IP – the layer to which the payload of this Ethernet frame will be passed – is IP.
 
 ![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/aa32eca0-b106-4543-8385-a3d5f70ea3e1)
 
@@ -59,6 +60,7 @@ protocol does this correspond to?
 ***
 
 3. Answer the following questions based on the contents of the ARP Request packets.
+
 a. What are the hexadecimal values for the source and destination addresses in the
  Ethernet frame containing the ARP request message?
 
@@ -77,6 +79,7 @@ Length is a 2-Byte field, which indicates the length of the entire Ethernet fram
 
 c. How many bytes from the very beginning of the Ethernet frame does the ARP
 opcode field begin?
+
       It begins 20 bytes from the beginning of the Ethernet frame
 
 
