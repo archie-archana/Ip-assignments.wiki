@@ -55,7 +55,7 @@ protocol does this correspond to?
 
 ![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/692f9b03-2622-4523-b06a-5813a4748028)
 
- it is used to indicate which [protocol](https://en.wikipedia.org/wiki/Communications_protocol) is [encapsulated] in the payload of the frame and is used at the receiving end by the [data link layer] to determine how the payload is processed. The same field is also used to indicate the size of some Ethernet frames.
+ it is used to indicate which protocol is encapsulated in the payload of the frame and is used at the receiving end by the data link layer to determine how the payload is processed. The same field is also used to indicate the size of some Ethernet frames.
 
 ***
 
