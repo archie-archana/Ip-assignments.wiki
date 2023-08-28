@@ -1,6 +1,9 @@
 Computer networking is the practice of interfacing two or more computing devices for the purpose of sharing data. Computer networks are built with a combination of hardware and software.
 Switches are used to create different network segments known as subnets.It filters and forwards packets based on MAC address.
 
+Assign IP address the router interfaces:
+    
+      To setup routers, we will assign IP address to the router interfaces.  a unique name(Ip) should be given to the router, as well as giving a description to the interfaces of the routers.
 
 Router 0:(First router)
 
@@ -60,6 +63,8 @@ ROUTER 6:
 
 STATIC ROUTING 
 
+Routing is at the core of every data network, moving information across an internetwork from source to destination. Routers are the devices responsible for the transfer of packets from one network to the next.Static routes are most often used to connect to a specific network or to provide a Gateway of Last nodes in network
+
 Router 0:
 
 ![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/266eaf1c-087a-42a4-a557-00285118af35)
@@ -77,6 +82,7 @@ ROUTER 6:
 ![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/af4cf9cb-c7eb-4387-bf1b-1ba3f72c2a6d)
 
 
+All devices are connected to one another and can share data within them.
 
 OUTPUT:
 
