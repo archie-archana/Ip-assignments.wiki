@@ -19,6 +19,7 @@ server_socket.listen(1)
 print("Server is waiting for a connection...")
 
 # Accept a client connection
+
 client_socket, client_address = server_socket.accept()
 
 print("Client connected from:", client_address)
@@ -78,10 +79,14 @@ import socket
 import threading
 import rsa
 # Define the server host and port
-HOST = '10.0.2.15'  # Change this to the server's address
+
+HOST = '10.0.2.15'  
+# Change this to the server's address
+
 PORT = 12345
 
 def receive_messages(client_socket):
+
     while True:
 
         try:
