@@ -1,6 +1,6 @@
-## TASK 1 : Socket program for the communication between single client and single sever without in any encryption(one way)## 
+## TASK 1 : Socket program for the communication between single chttps://github.com/archie-archana/Ip-assignments/wiki/_newlient and single sever without in any encryption(one way)## 
 
-`server.py
+server.py
 
 import socket
 
@@ -32,7 +32,8 @@ while True:
 
 # Close the client and server sockets
 client_socket.close()
-server_socket.close()`
+
+server_socket.close()
 
 `client.py
 import socket
