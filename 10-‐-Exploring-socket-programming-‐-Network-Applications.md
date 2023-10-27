@@ -109,7 +109,9 @@ client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 client_socket.connect((HOST, PORT))
 
 # Start a thread to receive and display messages
+
 receive_thread = threading.Thread(target=receive_messages, args=(client_socket,))
+
 receive_thread.start()
 
 # Send messages to the server
