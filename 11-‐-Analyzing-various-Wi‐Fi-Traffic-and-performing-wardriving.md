@@ -94,11 +94,15 @@ Beacon frames are used by the access points (and stations in an IBSS) to communi
 
 ## Wi-Fi with WPA3 – Personal
 
+WPA3 security also triumphs over WPA2 systems when it comes to open networks with an enhanced protection system. [WPA3 routers](https://www.netspotapp.com/hardware/wpa3-devices/#What_devices_support_WPA3) use Wi‑Fi CERTIFIED Enhanced Open, meaning that even when the devices connect to the WiFi router on an open network, there is strong encryption between the device and the router.
+
 ![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/1439cc7c-c4ba-4e42-93d1-2ed1ed1360e9)
 
 Comparing with the WPA2 PCAP file, we could observe that instead of Beacon Frame, Probe Request, and Probe Response, in WPA3 there are Clear-to-Send, Request-to-Send, Acknowledgement, and Data involved in the 802.11 packets.
 
 ## Wi-Fi with WPA2 – Enterprise
+
+Deploying WPA2-Enterprise requires a [RADIUS server](https://www.cloudradius.com/), which handles the task of authenticating network users access. The actual authentication process is based on the 802.1x policy and comes in several different systems labelled [EAP](https://www.securew2.com/solutions/eap-tls-authentication/). Because each device is authenticated before it connects, a personal, encrypted tunnel is effectively created between the device and the network.
 
 ### Beacon Frame
 
@@ -121,4 +125,27 @@ Comparing with the WPA2 PCAP file, we could observe that instead of Beacon Frame
 
 ![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/42b862b6-3c39-41cd-a400-6127445f25ad)
 
+### Start
 
+![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/d580caa7-b438-48fa-bc38-41481317edfd)
+
+### Four way handshake
+
+![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/111c0cbe-6fe3-4b8b-87b4-749e4168e232)
+
+
+
+![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/764f288b-b280-4781-997d-d761fae5cdd3)
+
+## Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+
+
+* We are able to see the latitude and longitude location of the Access Point.
+
+* We are also able to see the Channel in which the Access Point is broadcasting the beacons.
+
+* We are able to see the AuthMode and MAC address of the Access Point.
+
+* The KML file was imported to Google Earth and the location of the different access points were seen in the map.
+
+![image](https://github.com/archie-archana/Ip-assignments/assets/140914702/87488be4-c75b-4681-bd68-bf887a4ea720)
